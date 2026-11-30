@@ -22,7 +22,7 @@
 - 🏢 I run **[Ainetic Labs](https://ainetic-labs.github.io)**, a product and engineering studio for web apps, mobile apps and AI features.
 - 🧑‍💻 I design, build and maintain **full-stack web applications**, from typed APIs to polished React interfaces.
 - 👥 I **lead an engineering team of 8**, working with 10+ international clients to keep delivery on track and quality high.
-- 🎮 I work with **Unreal Engine and Pixel Streaming**, delivering real-time 3D experiences to any browser, and have worked with **[Eagle 3D Streaming](https://github.com/e3ds)**.
+- 🎮 I work with **Unreal Engine and Pixel Streaming**, delivering real-time 3D experiences to any browser, and have worked with **[Eagle 3D Streaming](https://github.com/e3ds)**, contributing to [E3DS-Iframe-Demo](https://github.com/e3ds/E3DS-Iframe-Demo) (embedding a UE stream in an iframe with two-way messaging between Unreal and the page).
 - 🤖 Previously **trained and evaluated AI models**, rating LLM responses for accuracy and instruction-following.
 - 🏆 **1,500+ problems** solved and **100+ contests** on Codeforces, LeetCode and HackerRank.
 - 🎓 B.Sc. in Computer Science & Engineering, **RUET**.
