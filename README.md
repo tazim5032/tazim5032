@@ -7,6 +7,7 @@
 
 <p align="center">
   <a href="https://tazim5032.github.io"><img src="https://img.shields.io/badge/Portfolio-tazim5032.github.io-18181b?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://github.com/e3ds"><img src="https://img.shields.io/badge/Eagle_3D_Streaming-worked_with-1B2A41?style=for-the-badge&logo=github&logoColor=white" alt="Eagle 3D Streaming"/></a>
   <a href="https://ainetic-labs.github.io"><img src="https://img.shields.io/badge/Ainetic_Labs-studio-2347c5?style=for-the-badge&logoColor=white" alt="Ainetic Labs"/></a>
   <a href="https://www.linkedin.com/in/mohammad-fakhrul-islam-tazim/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:mfittazim22@gmail.com"><img src="https://img.shields.io/badge/Email-mfittazim22%40gmail.com-3f3f46?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
@@ -21,7 +22,7 @@
 - 🏢 I run **[Ainetic Labs](https://ainetic-labs.github.io)**, a product and engineering studio for web apps, mobile apps and AI features.
 - 🧑‍💻 I design, build and maintain **full-stack web applications**, from typed APIs to polished React interfaces.
 - 👥 I **lead an engineering team of 8**, working with 10+ international clients to keep delivery on track and quality high.
-- 🎮 I work with **Unreal Engine and Pixel Streaming**, delivering real-time 3D experiences to any browser.
+- 🎮 I work with **Unreal Engine and Pixel Streaming**, delivering real-time 3D experiences to any browser, and have worked with **[Eagle 3D Streaming](https://github.com/e3ds)**.
 - 🤖 Previously **trained and evaluated AI models**, rating LLM responses for accuracy and instruction-following.
 - 🏆 **1,500+ problems** solved and **100+ contests** on Codeforces, LeetCode and HackerRank.
 - 🎓 B.Sc. in Computer Science & Engineering, **RUET**.
@@ -67,7 +68,7 @@ My product and engineering studio. We take web apps, mobile apps and AI features
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white"/> <img src="https://img.shields.io/badge/Zod-3E67B1?style=flat-square&logo=zod&logoColor=white"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white"/> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white"/> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white"/> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white"/>
 
 **Real-time 3D & tools**<br/>
-<img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white"/> <img src="https://img.shields.io/badge/Pixel_Streaming-27272A?style=flat-square&logo=webrtc&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Unreal_Engine-0E1128?style=flat-square&logo=unrealengine&logoColor=white"/> <a href="https://github.com/e3ds"><img src="https://img.shields.io/badge/Eagle_3D_Streaming-worked_with-1B2A41?style=flat-square&logo=github&logoColor=white" alt="Eagle 3D Streaming"/></a> <img src="https://img.shields.io/badge/Pixel_Streaming-27272A?style=flat-square&logo=webrtc&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white"/> <img src="https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white"/>
 
 ### 🏆 Competitive programming
 
